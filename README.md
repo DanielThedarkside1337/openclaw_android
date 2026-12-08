@@ -1,4 +1,4 @@
-# ⬢ LEMED CREATOR — OpenClaw AI Agent
+# ⬢ MONARCH CREATOR — OpenClaw AI Agent
 ### 📱 Panduan Pakai di HP Android
 
 > AI Agent bergaya terminal yang bisa baca/tulis file, browsing web, dan simpan memory — semua dari HP kamu.
