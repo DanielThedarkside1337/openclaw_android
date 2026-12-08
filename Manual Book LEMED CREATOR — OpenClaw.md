@@ -1,4 +1,4 @@
-# Manual Book LEMED CREATOR
+# Manual Book MONARCH CREATOR
 
 Panduan memasang dan memakai OpenClaw, agen AI bergaya terminal yang bisa membaca dan menulis file, membuka web, serta menyimpan memori, langsung dari HP Android.
 
